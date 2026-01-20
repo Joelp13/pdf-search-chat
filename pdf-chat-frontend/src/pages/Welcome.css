@@ -1,0 +1,141 @@
+/* =========================
+   WRAPPER
+========================= */
+.welcome-wrapper {
+  display: flex;
+  width: 100%;
+  min-height: 100vh;
+  padding-top: 64px; /* navbar height */
+  align-items: flex-start;
+}
+
+/* =========================
+   LEFT CONTENT (SCROLLS)
+========================= */
+.welcome-content {
+  width: 50%;
+  padding: 40px 80px 120px;
+  text-align: left;
+}
+
+/* =========================
+   SECTIONS
+========================= */
+.section {
+  scroll-margin-top: 96px; /* navbar offset */
+  max-width: 640px;
+  text-align: left;
+}
+
+/* =========================
+   HERO
+========================= */
+.hero h1 {
+  font-family: "Poppins", sans-serif;
+  font-size: 52px;
+  font-weight: 700;
+  color: #4f46e5;
+  margin: 0;
+}
+
+.hero h2 {
+  font-family: "Poppins", sans-serif;
+  font-size: 28px;
+  font-weight: 600;
+  color: #f59e0b;
+  margin-top: 12px;
+}
+
+.hero p {
+  margin: 24px 0 32px;
+  font-size: 16px;
+  color: #6b7280;
+  line-height: 1.7;
+  max-width: 520px;
+}
+
+/* =========================
+   BUTTON
+========================= */
+.continue-btn {
+  background: #c7c3ff;
+  color: #3f3d56;
+  padding: 14px 36px;
+  border-radius: 28px;
+  border: none;
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.continue-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(99, 102, 241, 0.25);
+}
+
+/* =========================
+   SECTION HEADINGS
+========================= */
+.section h3 {
+  font-family: "Poppins", sans-serif;
+  font-size: 28px;
+  color: #4f46e5;
+  margin-bottom: 16px;
+}
+
+.section p,
+.section li {
+  font-size: 16px;
+  color: #4b5563;
+  line-height: 1.7;
+}
+
+/* =========================
+   DIVIDERS
+========================= */
+.divider {
+  margin: 72px 0;
+  height: 1px;
+  width: 100%;
+  background: linear-gradient(
+    to right,
+    transparent,
+    #e5e7eb,
+    transparent
+  );
+}
+
+/* =========================
+   RIGHT IMAGE (FIXED)
+========================= */
+.welcome-image {
+  width: 50%;
+  position: fixed;
+  right: 0;
+  top: 64px;
+  height: calc(100vh - 64px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #ffffff;
+}
+
+.welcome-image img {
+  width: 80%;
+  max-width: 520px;
+}
+
+/* =========================
+   FADE-IN ANIMATIONS
+========================= */
+.fade-section {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.fade-section.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
